@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Interactive Quiz</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="css/quiz.css" />
+</head>
+
+<body>
+    <div class="quiz-wrapper">
+    <div class="quiz-container">
+
+      <div class="quiz-header">
+        <div class="quiz-title" id="quizTitle">JavaScript Knowledge Quiz</div>
+        <div class="timer-section">
+          <span id="timerLabel">Time Remaining:</span>
+          <span class="timer" id="timer">05:00</span>
+        </div>
+        <div class="progress-bar-container">
+          <div class="quiz-progress" id="progressBar"></div>
+        </div>
+      </div>
+
+      <div class="quiz-body" id="quizBody"></div>
+
+      <div class="quiz-footer" id="quizFooter">
+        <div class="question-counter" id="questionCounter">
+          Question 1 of 5
+        </div>
+        <button class="btn-next" id="nextBtn">
+          Next Question
+        </button>
+      </div>
+
+      <div class="results-container" id="resultsContainer">
+        <h2 id="resultHeading">Quiz Complete!</h2>
+
+        <div class="results-score" id="finalScore">0%</div>
+        <div class="results-message" id="resultsMessage">Great effort!</div>
+
+        <div class="results-details">
+          <div class="result-row">
+            <span class="result-label">Correct Answers:</span>
+            <span class="result-value" id="correctCount">0</span>
+          </div>
+          <div class="result-row">
+            <span class="result-label">Incorrect Answers:</span>
+            <span class="result-value" id="incorrectCount">0</span>
+          </div>
+          <div class="result-row">
+            <span class="result-label">Total Questions:</span>
+            <span class="result-value" id="totalQuestions">5</span>
+          </div>
+          <div class="result-row">
+            <span class="result-label">Time Taken:</span>
+            <span class="result-value" id="timeTaken">0:00</span>
+          </div>
+        </div>
+
+        <button class="btn-restart" id="restartBtn">
+          Restart Quiz
+        </button>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="./js/quiz.js"></script>
+</body>
+
+</html>
